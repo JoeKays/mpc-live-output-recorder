@@ -12,7 +12,7 @@ MPC: `out1-2`, `out3-4` and so on for the jacks, `usb1-2` to `usb23-24` for the 
 While it records the light of the button blinks, bright while Rec to Arrange is on and dimmed while it is off. If it cannot start, the
 light flickers for a second. Without Shift the button does what it always did. The files are in `MPC Documents/Recordings` on the internal drive.
 
-The Live Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too and show the levels of the
+The Live Web Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too and show the levels of the
 outputs from it. To record single tracks, see [Live Track Recorder](https://github.com/JoeKays/mpc-live-track-recorder).
 
 ## What you need
