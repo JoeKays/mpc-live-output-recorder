@@ -22,8 +22,11 @@ outputs from it. To record single tracks, see [Live Track Recorder](https://gith
 ## Install
 
 With [OpenMPC](https://open-mpc.github.io), or by hand with the `INSTALL.md` in the zip. **It runs as root inside the MPC app, like every add-in, and installing
-it restarts the MPC: save your project first.** On the Live III add-ins are gone after a reboot until they are installed again; see the
-documentation of OpenMPC for ways around that.
+it restarts the MPC: save your project first.**
+On the Live III add-ins are gone after a reboot. To have them loaded at every start, open **PATCHES** in the Plugin Manager once and apply
+**MPC Add-Ins patch: restore addins after a reboot**. The MPC then restarts itself one time after switching on. The patch comes from OpenMPC,
+which lists it for MPC OS 3.10.
+
 Up to v1.9.3 of mpc-oxi-e16 it was called OXIE16 Meter. Remove that first: `sh /data/mpc-addins/oxie16-meter/uninstall.sh`.
 
 ## How it works
