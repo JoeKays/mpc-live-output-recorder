@@ -1,0 +1,40 @@
+# Live Output Recorder
+
+An add-in for Akai MPCs that records the outputs 1/2, 3/4, 5/6 and 7/8, one FLAC file (24 bit) per pair, after the faders.
+
+## How to use it
+
+**Hold Shift and press Rec to Arrange** to start, the same again to stop. It does not start the MPC, press Play too.
+While it records the light of the button blinks, bright while Rec to Arrange is on and dimmed while it is off. If it cannot start, the
+light flickers for a second. Without Shift the button does what it always did. The files are in `MPC Documents/Recordings` on the internal drive.
+
+The Live Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too and show the levels of the
+outputs from it. To record single tracks, see [Live Track Recorder](https://github.com/JoeKays/mpc-live-track-recorder).
+
+## What you need
+
+- An MPC with 64-bit software (Gen2). It is tested on the **MPC Live III with MPC OS 3.11** only.
+- The button is known on the Live III, and on the XL, where nobody has tried it yet. For another model or another button, write its note
+  number, for example `0x20`, into the file `/data/mpc-addins/live-output-recorder/button` and restart the MPC. `off` in that file
+  leaves all buttons alone.
+- The function that Shift + Rec to Arrange has in a remap add-in is not reached while the recorder uses it.
+
+## Install
+
+With [OpenMPC](https://open-mpc.github.io), or by hand with the `INSTALL.md` in the zip. **It runs as root inside the MPC app, like every add-in, and installing
+it restarts the MPC: save your project first.** On the Live III add-ins are gone after a reboot until they are installed again; see the
+documentation of OpenMPC for ways around that.
+Up to v1.9.3 of mpc-oxi-e16 it was called OXIE16 Meter. Remove that first: `sh /data/mpc-addins/oxie16-meter/uninstall.sh`.
+
+## How it works
+
+The library sits between the MPC app and the system: it sees every block of audio on its way to the sound card, and the buttons on their
+way to the MPC. Everything is passed on, so other add-ins keep working. The audio thread only copies samples, files are written by a thread of
+its own. It uses no network. The levels for scripts: see the comment at the top of `meter.c`.
+
+## Build
+
+`make host-test` for the tests, `sh package.sh <version>` for the zip (needs docker). The zips of the releases are built by GitHub Actions, and
+`gh attestation verify <zip> --repo JoeKays/mpc-live-output-recorder` shows from which source.
+
+MIT license.
