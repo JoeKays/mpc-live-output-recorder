@@ -9,6 +9,6 @@ make aarch64
 rm -rf dist package; mkdir package
 cp addin.manifest build-aarch64/live-output-recorder.so LICENSE package/
 python3 "$MPC_VST/tools/release_addin.py" --dir package --version "$V" --repo JoeKays/mpc-live-output-recorder --license MIT -o dist \
-    --about "Shift + Rec to Arrange records the outputs 1/2 to 7/8, one FLAC file per pair." \
+    --about "Shift + Rec to Arrange records the outputs live, one FLAC file for every pair that plays." \
     --requires "An MPC with 64-bit software (Gen2); tested on the MPC Live III with MPC OS 3.11"
 python3 "$MPC_VST/tools/catalog_check.py" dist/*.zip --catalog --expect-id live-output-recorder --expect-repo JoeKays/mpc-live-output-recorder

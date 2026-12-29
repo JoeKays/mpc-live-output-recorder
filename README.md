@@ -1,10 +1,13 @@
 # Live Output Recorder
 
-An add-in for Akai MPCs that records the outputs 1/2, 3/4, 5/6 and 7/8, one FLAC file (24 bit) per pair, after the faders.
+An add-in for Akai MPCs that records the outputs **live, whether the MPC plays or is stopped**: one FLAC file (24 bit) per stereo pair, after the faders.
+
+Out 1/2 always gets a file. Every other output gets one as soon as something plays on it, with silence in front, so all files start
+together and have the same length. An output that stays silent gets none.
 
 ## How to use it
 
-**Hold Shift and press Rec to Arrange** to start, the same again to stop. It does not start the MPC, press Play too.
+**Hold Shift and press Rec to Arrange** to start, the same again to stop.
 While it records the light of the button blinks, bright while Rec to Arrange is on and dimmed while it is off. If it cannot start, the
 light flickers for a second. Without Shift the button does what it always did. The files are in `MPC Documents/Recordings` on the internal drive.
 
