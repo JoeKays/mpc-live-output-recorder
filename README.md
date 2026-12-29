@@ -3,7 +3,8 @@
 An add-in for Akai MPCs that records the outputs **live, whether the MPC plays or is stopped**: one FLAC file (24 bit) per stereo pair, after the faders.
 
 Out 1/2 always gets a file. Every other output gets one as soon as something plays on it, with silence in front, so all files start
-together and have the same length. An output that stays silent gets none.
+together and have the same length. An output that stays silent gets none. The files are named like the outputs on the
+MPC: `out1-2`, `out3-4` and so on for the jacks, `usb1-2` to `usb23-24` for the USB outputs. Single outputs like `Out 3` are one side of their pair.
 
 ## How to use it
 
