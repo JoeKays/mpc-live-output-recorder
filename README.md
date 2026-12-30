@@ -15,6 +15,20 @@ light flickers for a second. Without Shift the button does what it always did. T
 The Live Web Mixer and the OXI E16 script of [mpc-oxi-e16](https://github.com/JoeKays/mpc-oxi-e16) can start it too and show the levels of the
 outputs from it. To record single tracks, see [Live Track Recorder](https://github.com/JoeKays/mpc-live-track-recorder).
 
+## Works together with
+
+This is one of seven projects for the MPC. Take only what you need, they find each other. All are in the [Open MPC catalog](https://open-mpc.github.io/).
+
+| Project | What it does | Needs |
+| --- | --- | --- |
+| [Live Track Recorder](https://github.com/JoeKays/mpc-live-track-recorder) | an insert that records tracks live, one file each | - |
+| **Live Output Recorder** (this one) | records the outputs live, and gives mixer and E16 their meters | - |
+| [Live Web Mixer](https://github.com/JoeKays/mpc-live-web-mixer) | mixer and clips of the MPC in a browser | Live Library, Live Web Server |
+| [OXI E16 for MPC](https://github.com/JoeKays/mpc-oxi-e16) | the OXI E16 as a controller for mixer and Q-Links | Live Library |
+| [Live Web E16](https://github.com/JoeKays/mpc-live-web-e16) | the layout editor for the OXI E16, in a browser | Live Web Server |
+| [Live Library](https://github.com/JoeKays/mpc-live-library) | what the script API of the MPC does not offer, for scripts | - |
+| [Live Web Server](https://github.com/JoeKays/mpc-live-web-server) | one web server for the pages of all of them | - |
+
 ## What you need
 
 - An MPC with 64-bit software (Gen2). It is tested on the **MPC Live III with MPC OS 3.11** only.
