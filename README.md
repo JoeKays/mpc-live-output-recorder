@@ -59,3 +59,8 @@ its own. It uses no network. The levels for scripts: see the comment at the top 
 `gh attestation verify <zip> --repo JoeKays/mpc-live-output-recorder` shows from which source.
 
 MIT license.
+
+## Not from Akai
+
+No software or firmware of Akai Professional or inMusic is in this repository. This project is not connected with Akai Professional or inMusic and not
+endorsed by them. Akai Professional and MPC are trademarks of inMusic Brands, Inc.
