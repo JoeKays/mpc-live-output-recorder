@@ -51,7 +51,7 @@ Up to v1.9.3 of mpc-oxi-e16 it was called OXIE16 Meter. Remove that first: `sh /
 
 The library sits between the MPC app and the system: it sees every block of audio on its way to the sound card, and the buttons on their
 way to the MPC. Everything is passed on, so other add-ins keep working. The audio thread only copies samples, files are written by a thread of
-its own. It uses no network. The levels for scripts: see the comment at the top of `meter.c`.
+its own. It uses no network. The levels for scripts: [docs/DEVELOPER.md](docs/DEVELOPER.md).
 
 ## Build
 
